@@ -1,0 +1,12 @@
+C:\Alberto 24720\Practica4\Practica4\bin\Debug\Practica4.exe.config
+C:\Alberto 24720\Practica4\Practica4\bin\Debug\Practica4.exe
+C:\Alberto 24720\Practica4\Practica4\bin\Debug\Practica4.pdb
+C:\Alberto 24720\Practica4\Practica4\bin\Debug\Practica4.xml
+C:\Alberto 24720\Practica4\Practica4\obj\Debug\Practica4.vbprojAssemblyReference.cache
+C:\Alberto 24720\Practica4\Practica4\obj\Debug\Practica4.Form1.resources
+C:\Alberto 24720\Practica4\Practica4\obj\Debug\Practica4.Resources.resources
+C:\Alberto 24720\Practica4\Practica4\obj\Debug\Practica4.vbproj.GenerateResource.cache
+C:\Alberto 24720\Practica4\Practica4\obj\Debug\Practica4.vbproj.CoreCompileInputs.cache
+C:\Alberto 24720\Practica4\Practica4\obj\Debug\Practica4.exe
+C:\Alberto 24720\Practica4\Practica4\obj\Debug\Practica4.xml
+C:\Alberto 24720\Practica4\Practica4\obj\Debug\Practica4.pdb
